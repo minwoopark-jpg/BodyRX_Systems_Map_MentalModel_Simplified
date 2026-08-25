@@ -1,0 +1,546 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gexf version="1.2" xmlns="http://www.gexf.net/1.2draft" xmlns:viz="http:///www.gexf.net/1.1draft/viz">
+  <meta/>
+  <graph defaultedgetype="directed">
+    <attributes class="node">
+      <attribute id="stage" title="stage" type="string"/>
+      <attribute id="kind" title="kind" type="string"/>
+      <attribute id="rawSize" title="rawSize" type="integer"/>
+    </attributes>
+    <attributes class="edge">
+      <attribute id="relationship" title="relationship" type="string"/>
+      <attribute id="rawWeight" title="rawWeight" type="integer"/>
+    </attributes>
+    <nodes>
+      <node id="athlete" label="Athlete">
+        <attvalues>
+          <attvalue for="stage" value="Across system"/>
+          <attvalue for="kind" value="core"/>
+          <attvalue for="rawSize" value="50"/>
+        </attvalues>
+        <viz:color r="125" g="177" b="43"/>
+        <viz:size value="50"/>
+        <viz:position x="-716.8873992178228" y="16.966458612739572" z="0"/>
+      </node>
+      <node id="coach" label="Coach">
+        <attvalues>
+          <attvalue for="stage" value="1. Train"/>
+          <attvalue for="kind" value="core"/>
+          <attvalue for="rawSize" value="30"/>
+        </attvalues>
+        <viz:color r="150" g="62" b="84"/>
+        <viz:size value="30"/>
+        <viz:position x="-760" y="170" z="0"/>
+      </node>
+      <node id="pamsys" label="PAMSys">
+        <attvalues>
+          <attvalue for="stage" value="1. Train"/>
+          <attvalue for="kind" value="core"/>
+          <attvalue for="rawSize" value="31"/>
+        </attvalues>
+        <viz:color r="0" g="178" b="235"/>
+        <viz:size value="31"/>
+        <viz:position x="-769.2544322328331" y="-163.18734919606405" z="0"/>
+      </node>
+      <node id="training" label="Training Context">
+        <attvalues>
+          <attvalue for="stage" value="1. Train"/>
+          <attvalue for="kind" value="process"/>
+          <attvalue for="rawSize" value="15"/>
+        </attvalues>
+        <viz:color r="106" g="205" b="235"/>
+        <viz:size value="15"/>
+        <viz:position x="-590" y="-120" z="0"/>
+      </node>
+      <node id="pressure" label="Training and Return Pressure">
+        <attvalues>
+          <attvalue for="stage" value="1. Train"/>
+          <attvalue for="kind" value="consequence"/>
+          <attvalue for="rawSize" value="13"/>
+        </attvalues>
+        <viz:color r="220" g="93" b="117"/>
+        <viz:size value="13"/>
+        <viz:position x="-600.9144895136735" y="139.18442894404362" z="0"/>
+      </node>
+      <node id="symptom" label="Symptom Reporting">
+        <attvalues>
+          <attvalue for="stage" value="2. Assess"/>
+          <attvalue for="kind" value="process"/>
+          <attvalue for="rawSize" value="17"/>
+        </attvalues>
+        <viz:color r="255" g="166" b="96"/>
+        <viz:size value="17"/>
+        <viz:position x="-478.5886424162734" y="-38.73785739729375" z="0"/>
+      </node>
+      <node id="doctor" label="Doctor">
+        <attvalues>
+          <attvalue for="stage" value="2. Assess"/>
+          <attvalue for="kind" value="core"/>
+          <attvalue for="rawSize" value="32"/>
+        </attvalues>
+        <viz:color r="255" g="106" b="51"/>
+        <viz:size value="32"/>
+        <viz:position x="-366.00986829873233" y="250.79977546341235" z="0"/>
+      </node>
+      <node id="diagnosis" label="Diagnosis and Referral">
+        <attvalues>
+          <attvalue for="stage" value="2. Assess"/>
+          <attvalue for="kind" value="decision"/>
+          <attvalue for="rawSize" value="17"/>
+        </attvalues>
+        <viz:color r="255" g="153" b="86"/>
+        <viz:size value="17"/>
+        <viz:position x="-90" y="190" z="0"/>
+      </node>
+      <node id="pt_eval" label="PT Evaluation">
+        <attvalues>
+          <attvalue for="stage" value="2. Assess"/>
+          <attvalue for="kind" value="process"/>
+          <attvalue for="rawSize" value="17"/>
+        </attvalues>
+        <viz:color r="75" g="220" b="235"/>
+        <viz:size value="17"/>
+        <viz:position x="-226.54105390148982" y="-28.92773672163127" z="0"/>
+      </node>
+      <node id="pt" label="Physical Therapy">
+        <attvalues>
+          <attvalue for="stage" value="3. Prescribe"/>
+          <attvalue for="kind" value="core"/>
+          <attvalue for="rawSize" value="42"/>
+        </attvalues>
+        <viz:color r="0" g="210" b="232"/>
+        <viz:size value="42"/>
+        <viz:position x="-33.39242977110649" y="3.084810656861606" z="0"/>
+      </node>
+      <node id="plan" label="Rehabilitation Plan">
+        <attvalues>
+          <attvalue for="stage" value="3. Prescribe"/>
+          <attvalue for="kind" value="decision"/>
+          <attvalue for="rawSize" value="18"/>
+        </attvalues>
+        <viz:color r="70" g="220" b="232"/>
+        <viz:size value="18"/>
+        <viz:position x="309.68512753783403" y="51.667178803312105" z="0"/>
+      </node>
+      <node id="supervised" label="Supervised Rehabilitation">
+        <attvalues>
+          <attvalue for="stage" value="4. Rehabilitate"/>
+          <attvalue for="kind" value="process"/>
+          <attvalue for="rawSize" value="16"/>
+        </attvalues>
+        <viz:color r="126" g="226" b="232"/>
+        <viz:size value="16"/>
+        <viz:position x="265" y="170" z="0"/>
+      </node>
+      <node id="bodyrx" label="BodyRx">
+        <attvalues>
+          <attvalue for="stage" value="4. Rehabilitate"/>
+          <attvalue for="kind" value="core"/>
+          <attvalue for="rawSize" value="35"/>
+        </attvalues>
+        <viz:color r="237" g="176" b="193"/>
+        <viz:size value="35"/>
+        <viz:position x="497.90997657941244" y="-10.051153109805242" z="0"/>
+      </node>
+      <node id="guided" label="Guided Home Exercise">
+        <attvalues>
+          <attvalue for="stage" value="4. Rehabilitate"/>
+          <attvalue for="kind" value="process"/>
+          <attvalue for="rawSize" value="17"/>
+        </attvalues>
+        <viz:color r="245" g="199" b="210"/>
+        <viz:size value="17"/>
+        <viz:position x="392.42386493300876" y="273.548051529377" z="0"/>
+      </node>
+      <node id="home" label="Home Rehabilitation">
+        <attvalues>
+          <attvalue for="stage" value="4. Rehabilitate"/>
+          <attvalue for="kind" value="process"/>
+          <attvalue for="rawSize" value="18"/>
+        </attvalues>
+        <viz:color r="245" g="199" b="210"/>
+        <viz:size value="18"/>
+        <viz:position x="534.4379031288958" y="214.77753579648754" z="0"/>
+      </node>
+      <node id="parents" label="Parents">
+        <attvalues>
+          <attvalue for="stage" value="4. Rehabilitate"/>
+          <attvalue for="kind" value="core"/>
+          <attvalue for="rawSize" value="29"/>
+        </attvalues>
+        <viz:color r="159" g="130" b="246"/>
+        <viz:size value="29"/>
+        <viz:position x="785" y="170" z="0"/>
+      </node>
+      <node id="adherence" label="Adherence and Performance Data">
+        <attvalues>
+          <attvalue for="stage" value="4. Rehabilitate"/>
+          <attvalue for="kind" value="data"/>
+          <attvalue for="rawSize" value="16"/>
+        </attvalues>
+        <viz:color r="183" g="166" b="232"/>
+        <viz:size value="16"/>
+        <viz:position x="744.6816902543546" y="-244.00191411663016" z="0"/>
+      </node>
+      <node id="safety" label="Safety Escalation">
+        <attvalues>
+          <attvalue for="stage" value="4. Rehabilitate"/>
+          <attvalue for="kind" value="consequence"/>
+          <attvalue for="rawSize" value="14"/>
+        </attvalues>
+        <viz:color r="255" g="93" b="93"/>
+        <viz:size value="14"/>
+        <viz:position x="440" y="-310" z="0"/>
+      </node>
+      <node id="review" label="Progress Reassessment">
+        <attvalues>
+          <attvalue for="stage" value="4. Rehabilitate"/>
+          <attvalue for="kind" value="process"/>
+          <attvalue for="rawSize" value="17"/>
+        </attvalues>
+        <viz:color r="85" g="217" b="230"/>
+        <viz:size value="17"/>
+        <viz:position x="785" y="0" z="0"/>
+      </node>
+      <node id="modify" label="Plan Modification">
+        <attvalues>
+          <attvalue for="stage" value="4. Rehabilitate"/>
+          <attvalue for="kind" value="decision"/>
+          <attvalue for="rawSize" value="16"/>
+        </attvalues>
+        <viz:color r="75" g="210" b="225"/>
+        <viz:size value="16"/>
+        <viz:position x="610" y="-310" z="0"/>
+      </node>
+      <node id="readiness" label="Psychological Readiness">
+        <attvalues>
+          <attvalue for="stage" value="5. Return"/>
+          <attvalue for="kind" value="consequence"/>
+          <attvalue for="rawSize" value="15"/>
+        </attvalues>
+        <viz:color r="215" g="124" b="214"/>
+        <viz:size value="15"/>
+        <viz:position x="1027.7635006906933" y="167.20140401271965" z="0"/>
+      </node>
+      <node id="clearance" label="Medical Clearance">
+        <attvalues>
+          <attvalue for="stage" value="5. Return"/>
+          <attvalue for="kind" value="decision"/>
+          <attvalue for="rawSize" value="17"/>
+        </attvalues>
+        <viz:color r="255" g="153" b="86"/>
+        <viz:size value="17"/>
+        <viz:position x="955" y="-155" z="0"/>
+      </node>
+      <node id="return" label="Shared Return Decision">
+        <attvalues>
+          <attvalue for="stage" value="5. Return"/>
+          <attvalue for="kind" value="decision"/>
+          <attvalue for="rawSize" value="20"/>
+        </attvalues>
+        <viz:color r="252" g="184" b="91"/>
+        <viz:size value="20"/>
+        <viz:position x="1125" y="0" z="0"/>
+      </node>
+      <node id="training_mod" label="Training Modification">
+        <attvalues>
+          <attvalue for="stage" value="5. Return"/>
+          <attvalue for="kind" value="process"/>
+          <attvalue for="rawSize" value="17"/>
+        </attvalues>
+        <viz:color r="190" g="100" b="120"/>
+        <viz:size value="17"/>
+        <viz:position x="1440.5270013813865" y="-2.798595987280571" z="0"/>
+      </node>
+    </nodes>
+    <edges>
+      <edge id="e00" source="coach" target="athlete" weight="2" label="directs training">
+        <attvalues>
+          <attvalue for="relationship" value="directs training"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e01" source="coach" target="pressure" weight="2" label="may create">
+        <attvalues>
+          <attvalue for="relationship" value="may create"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e02" source="pressure" target="symptom" weight="2" label="may suppress">
+        <attvalues>
+          <attvalue for="relationship" value="may suppress"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e03" source="athlete" target="pamsys" weight="2" label="wears during training">
+        <attvalues>
+          <attvalue for="relationship" value="wears during training"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e04" source="pamsys" target="training" weight="2" label="provides activity context">
+        <attvalues>
+          <attvalue for="relationship" value="provides activity context"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e05" source="training" target="pt_eval" weight="2" label="informs, not diagnoses">
+        <attvalues>
+          <attvalue for="relationship" value="informs, not diagnoses"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e06" source="training" target="doctor" weight="2" label="provides contextual evidence">
+        <attvalues>
+          <attvalue for="relationship" value="provides contextual evidence"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e07" source="athlete" target="symptom" weight="2" label="reports symptoms">
+        <attvalues>
+          <attvalue for="relationship" value="reports symptoms"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e08" source="symptom" target="doctor" weight="2" label="triggers medical assessment">
+        <attvalues>
+          <attvalue for="relationship" value="triggers medical assessment"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e09" source="doctor" target="diagnosis" weight="2" label="diagnoses and determines referral">
+        <attvalues>
+          <attvalue for="relationship" value="diagnoses and determines referral"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e10" source="diagnosis" target="pt_eval" weight="2" label="authorizes rehabilitation pathway">
+        <attvalues>
+          <attvalue for="relationship" value="authorizes rehabilitation pathway"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e11" source="athlete" target="pt_eval" weight="2" label="participates in">
+        <attvalues>
+          <attvalue for="relationship" value="participates in"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e12" source="pt_eval" target="pt" weight="2" label="informs clinical judgment">
+        <attvalues>
+          <attvalue for="relationship" value="informs clinical judgment"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e13" source="pt" target="plan" weight="2" label="prescribes">
+        <attvalues>
+          <attvalue for="relationship" value="prescribes"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e14" source="plan" target="supervised" weight="2" label="guides">
+        <attvalues>
+          <attvalue for="relationship" value="guides"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e15" source="plan" target="bodyrx" weight="2" label="configures within clinical limits">
+        <attvalues>
+          <attvalue for="relationship" value="configures within clinical limits"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e16" source="supervised" target="athlete" weight="2" label="builds capacity and technique">
+        <attvalues>
+          <attvalue for="relationship" value="builds capacity and technique"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e17" source="bodyrx" target="guided" weight="2" label="delivers prescribed guidance">
+        <attvalues>
+          <attvalue for="relationship" value="delivers prescribed guidance"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e18" source="guided" target="home" weight="2" label="structures">
+        <attvalues>
+          <attvalue for="relationship" value="structures"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e19" source="home" target="athlete" weight="2" label="requires active participation">
+        <attvalues>
+          <attvalue for="relationship" value="requires active participation"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e20" source="parents" target="home" weight="2" label="supports routine and access">
+        <attvalues>
+          <attvalue for="relationship" value="supports routine and access"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e21" source="parents" target="athlete" weight="2" label="supports, does not decide">
+        <attvalues>
+          <attvalue for="relationship" value="supports, does not decide"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e22" source="home" target="adherence" weight="2" label="generates">
+        <attvalues>
+          <attvalue for="relationship" value="generates"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e23" source="adherence" target="bodyrx" weight="2" label="is recorded by">
+        <attvalues>
+          <attvalue for="relationship" value="is recorded by"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e24" source="bodyrx" target="review" weight="2" label="returns progress information">
+        <attvalues>
+          <attvalue for="relationship" value="returns progress information"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e25" source="athlete" target="safety" weight="2" label="reports adverse response">
+        <attvalues>
+          <attvalue for="relationship" value="reports adverse response"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e26" source="bodyrx" target="safety" weight="2" label="flags predefined concern">
+        <attvalues>
+          <attvalue for="relationship" value="flags predefined concern"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e27" source="safety" target="pt" weight="2" label="escalates to clinician">
+        <attvalues>
+          <attvalue for="relationship" value="escalates to clinician"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e28" source="review" target="pt" weight="2" label="supports reassessment">
+        <attvalues>
+          <attvalue for="relationship" value="supports reassessment"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e29" source="pt" target="modify" weight="2" label="authorizes">
+        <attvalues>
+          <attvalue for="relationship" value="authorizes"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e30" source="modify" target="plan" weight="2" label="updates">
+        <attvalues>
+          <attvalue for="relationship" value="updates"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e31" source="review" target="readiness" weight="2" label="must consider">
+        <attvalues>
+          <attvalue for="relationship" value="must consider"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e32" source="athlete" target="readiness" weight="2" label="communicates confidence and fear">
+        <attvalues>
+          <attvalue for="relationship" value="communicates confidence and fear"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e33" source="doctor" target="clearance" weight="2" label="determines medical clearance">
+        <attvalues>
+          <attvalue for="relationship" value="determines medical clearance"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e34" source="pt" target="clearance" weight="2" label="provides functional evidence">
+        <attvalues>
+          <attvalue for="relationship" value="provides functional evidence"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e35" source="clearance" target="return" weight="2" label="constrains">
+        <attvalues>
+          <attvalue for="relationship" value="constrains"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e36" source="readiness" target="return" weight="2" label="informs">
+        <attvalues>
+          <attvalue for="relationship" value="informs"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e37" source="athlete" target="return" weight="2" label="participates in">
+        <attvalues>
+          <attvalue for="relationship" value="participates in"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e38" source="return" target="training_mod" weight="2" label="authorizes graded return">
+        <attvalues>
+          <attvalue for="relationship" value="authorizes graded return"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e39" source="training_mod" target="coach" weight="2" label="guides approved training change">
+        <attvalues>
+          <attvalue for="relationship" value="guides approved training change"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="e40" source="training_mod" target="pamsys" weight="2" label="creates new training context">
+        <attvalues>
+          <attvalue for="relationship" value="creates new training context"/>
+          <attvalue for="rawWeight" value="2"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
